@@ -1,0 +1,25 @@
+{
+  "name": "kaiaguard-mcp",
+  "version": "1.0.0",
+  "description": "Offline deterministic Fee Delegation, KIP-247/KIP-245 Gas Abstraction, AccountKey, Precompile, and Mini Dapp security verifier plus stateless MCP server for the Kaia ecosystem.",
+  "license": "MIT",
+  "type": "module",
+  "author": "Nguyen Quang Huy <duongynhi000005@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duongynhi000006-tech/kaiaguard-mcp"
+  },
+  "homepage": "https://kaiaguard-mcp.pages.dev",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "kaiaguard": "./scripts/kaiaguard_cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/kaiaguard.test.mjs",
+    "self-test": "node scripts/kaiaguard_cli.mjs --self-test",
+    "verify": "node scripts/verify_stage_integrity.mjs",
+    "pdf:check": "node scripts/build_proposal_pdf.mjs --check"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "grant_program": "Kaia DLT Foundation - IOK Program (Ignite on Kaia) Funding Request",
+  "official_source_page": "https://www.kaia.io/iok-submission",
+  "portal_short_url": "https://forms.gle/9Euo28p1AsH39yHx7",
+  "portal_canonical_url": "https://docs.google.com/forms/d/e/1FAIpQLSeJ9mzSwrs9DAKR8BXHW90PJLysQVZMUet0c_JFnNDfKUjEiQ/viewform",
+  "portal_verified_single_page": true,
+  "portal_page_breaks": 0,
+  "portal_captcha_present": false,
+  "portal_login_required": false,
+  "requested_amount_usd_equiv_kaia": 20000,
+  "optional_phase1_pilot_usd_equiv_kaia": 10000,
+  "milestone_breakdown_usd": {
+    "M1_weeks_1_4": 7000,
+    "M2_weeks_5_8": 7000,
+    "M3_weeks_9_12": 6000,
+    "total": 20000
+  },
+  "fields": [
+    {
+      "entry_id": "entry.1580909230",
+      "label": "Project Name",
+      "type": "short_text",
+      "required": true,
+      "value": "KaiaGuard-MCP"
+    },
+    {
+      "entry_id": "entry.512587474",
+      "label": "Main Contact Person (Name & Role)",
+      "type": "short_text",
+      "required": true,
+      "value": "Nguyen Quang Huy - Solo Open-Source Maintainer & Security Engineer"
+    },
+    {
+      "entry_id": "entry.1786938250",
+      "label": "Contact Email and Telegram Handle",
+      "type": "short_text",
+      "required": true,
+      "value": "duongynhi000005@gmail.com | Telegram: @nhi2183"
+    },
+    {
+      "entry_id": "entry.796130981",
+      "label": "Kaia Ecosystem Status",
+      "type": "radio",
+      "required": true,
+      "allowed_options": [
+        "Already launched on Kaia",
+        "Preparing for launch (within 1-2 months)",
+        "Considering Kaia integration",
+        "Other (please specify)"
+      ],
+      "value": "Preparing for launch (within 1-2 months)"
+    },
+    {
+      "entry_id": "entry.749534464",
+      "label": "Smart Contract Address (if deployed on Kaia)",
+      "type": "short_text",
+      "required": false,
+      "value": ""
+    },
+    {
+      "entry_id": "entry.476881532",
+      "label": "Requested Funding Amount (in KAIA or USD)",
+      "type": "short_text",
+      "required": true,
+      "value": "$20,000 USD equivalent in KAIA (12-week 3-milestone track; $10,000 USD 5-week Phase-1 pilot option available)"
+    },
+    {
+      "entry_id": "entry.311202582",
+      "label": "Purpose of the Fund",
+      "type": "radio",
+      "required": true,
+      "allowed_options": [
+        "Go-to-Market / User Acquisition",
+        "Reward Matching / Retention Campaign",
+        "Infrastructure Cost (e.g. hosting, Kaia integration)",
+        "Event Sponsorship",
+        "Other (please specify)"
+      ],
+      "value": "Infrastructure Cost (e.g. hosting, Kaia integration)"
+    },
+    {
+      "entry_id": "entry.1781079259",
+      "label": "Describe How You Will Use the Fund",
+      "type": "paragraph",
+      "required": true,
+      "value": "KaiaGuard-MCP v1.0.0 is an MIT open-source, zero-dependency security verification toolkit and stateless MCP server (https://kaiaguard-mcp.pages.dev) built specifically for Kaia Mainnet (Chain ID 8217), Kairos Testnet (Chain ID 1001), and LINE Mini Dapps. It enforces 34 deterministic rules across 4 Kaia-native pillars (FDEL-01..06 Fee Delegation & SenderTxHash anti-drain guard, KIPG-01..06 KIP-247/KIP-245 atomic Gas Abstraction & GSR verifier, ACCT-01..06 AccountKeyWeightedMultiSig/AccountKeyRoleBased & 0x3FD/0x3FE/0x3FF precompile + LINE Mini Dapp WebView guard, and KAIA-01..16 comment-stripped OASIS SARIF 2.1.0 static auditor) with bit-exact JS ESM and Python 3.10+ parity. Funding ($20,000 USD equiv. KAIA over 12 weeks) covers: Milestone 1 ($7,000, Weeks 1-4) - Kairos Testnet (1001) & Mainnet (8217) GitHub Action CI release, live GaslessSwapRouter registry verification packs, and hardened Fee-Payer relayer reference blueprints; Milestone 2 ($7,000, Weeks 5-8) - LINE Mini Dapp WebView & AccountKeyRoleBased integration templates, edge MCP server operations, and developer documentation; Milestone 3 ($6,000, Weeks 9-12) - Onboarding audits for early Kaia/LINE Mini Dapp builders, 10+ MIT starter templates, and community adoption deliverables. An optional $10,000 USD 5-week Phase-1 pilot is also offered."
+    },
+    {
+      "entry_id": "entry.2083376630",
+      "label": "Target Outcomes or KPIs",
+      "type": "short_text",
+      "required": true,
+      "value": ">=30 Kaia/LINE Mini Dapp repos running KaiaGuard SARIF CI, >=20 audited Fee-Delegation & KIP-247 configs, >=10 MIT Kairos-to-Mainnet starter templates, >=50 weekly stateless MCP calls, 0% gas-drain/FoT regressions in covered relayers"
+    },
+    {
+      "entry_id": "entry.215852114",
+      "label": "Link to Proposal / Notion Page / Pitch Deck",
+      "type": "short_text",
+      "required": true,
+      "value": "https://kaiaguard-mcp.pages.dev/KaiaGuard_MCP_Kaia_IOK_20k_Proposal.pdf | Repo: https://github.com/duongynhi000006-tech/kaiaguard-mcp"
+    },
+    {
+      "entry_id": "entry.1322511746",
+      "label": "Wallet Address",
+      "type": "short_text",
+      "required": true,
+      "value": "To be provided upon KYC and grant agreement execution (Kaia Mainnet Chain ID 8217 EVM-compatible address)"
+    },
+    {
+      "entry_id": "entry.990727095",
+      "label": "Other Notes (Optional)",
+      "type": "paragraph",
+      "required": false,
+      "value": "Working v1.0.0 prototype already live and open-source under MIT with 34 deterministic rules, 5 stateless MCP tools, bit-exact JS ESM and Python stdlib engines, and 8 synthetic calibration fixtures (tagged synthetic_calibration_fixture: true for offline CI calibration). Solo Vietnam-based APAC builder; $0 prior funding; 0% equity requested; happy to start with the $10,000 5-week Phase-1 pilot if preferred."
+    },
+    {
+      "entry_id": "entry.743965097",
+      "label": "Do you agree to share progress and outcomes with the Kaia Foundation team?",
+      "type": "radio",
+      "required": true,
+      "allowed_options": [
+        "Yes",
+        "No"
+      ],
+      "value": "Yes"
+    },
+    {
+      "entry_id": "entry.381620510",
+      "label": "Kaia Foundation team member who referred or recommended this program",
+      "type": "short_text",
+      "required": false,
+      "value": ""
+    }
+  ]
+}

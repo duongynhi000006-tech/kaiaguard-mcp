@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "name": "KaiaGuard-MCP",
+  "version": "1.0.0",
+  "protocol_version": "2025-03-26",
+  "description": "Offline deterministic Fee Delegation, KIP-247/KIP-245 Gas Abstraction, AccountKey, Precompile (0x3FD/0x3FE/0x3FF), and LINE Mini Dapp security verifier plus stateless MCP server for Kaia Mainnet (8217) and Kairos Testnet (1001).",
+  "license": "MIT",
+  "repository": "https://github.com/duongynhi000006-tech/kaiaguard-mcp",
+  "homepage": "https://kaiaguard-mcp.pages.dev",
+  "proposal_pdf": "https://kaiaguard-mcp.pages.dev/KaiaGuard_MCP_Kaia_IOK_20k_Proposal.pdf",
+  "contact": "duongynhi000005@gmail.com",
+  "stateless": true,
+  "chain_ids": {
+    "mainnet": 8217,
+    "kairos_testnet": 1001
+  },
+  "endpoints": {
+    "health": "https://kaiaguard-mcp.pages.dev/health",
+    "mcp": "https://kaiaguard-mcp.pages.dev/mcp"
+  },
+  "rules": {
+    "total": 34,
+    "fee_delegation": 6,
+    "gasless_kip247": 6,
+    "account_keys": 6,
+    "static_source": 16
+  },
+  "tools": [
+    "kaiaguard_audit_fee_delegation",
+    "kaiaguard_verify_gasless_bundle",
+    "kaiaguard_audit_account_keys",
+    "kaiaguard_audit_source",
+    "kaiaguard_suite_summary"
+  ]
+}

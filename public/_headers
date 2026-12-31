@@ -1,0 +1,24 @@
+# Cloudflare Pages security headers for KaiaGuard-MCP v1.0.0
+# Strict hash-only comments; zero C-style comments.
+
+/*
+  Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; frame-ancestors 'none'; base-uri 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+/health
+  Cache-Control: no-store
+  X-Content-Type-Options: nosniff
+
+/mcp
+  Cache-Control: no-store
+  X-Content-Type-Options: nosniff
+
+/KaiaGuard_MCP_Kaia_IOK_20k_Proposal.pdf
+  Content-Type: application/pdf
+  Content-Disposition: inline; filename="KaiaGuard_MCP_Kaia_IOK_20k_Proposal.pdf"
+  Cache-Control: public, max-age=3600
+  X-Content-Type-Options: nosniff
